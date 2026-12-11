@@ -19,6 +19,9 @@ Cada carpeta de `src/exercises/` es un ejercicio independiente con:
 | `interfaces` | Interfaces vs type aliases, opcionales, readonly |
 | `clases-generics` | Classes, herencia, generics básicos |
 | `never` | El tipo never y sus casos de uso |
+| `tuplas` | Tuplas, acceso por índice, longitud fija, destructuring |
+| `union-types` | Union types, narrowing con typeof, string | number |
+| `function-types` | Firmas de llamada, funciones de orden superior, `=>` vs `function` |
 
 ## Cómo correr
 
