@@ -1,0 +1,17 @@
+// Ejercicio: Union Types
+//
+// Objetivo: Practicar el tipo union (|) y los narrowing de tipos.
+//
+// 1. Declará una variable `id` con tipo `string | number` y asignale el valor `"123"`.
+// 2. Escribí una función `mostrarId(id: string | number)` que imprima el id
+//    precedido de "ID: ".
+// 3. Dentro de la función, usá tipo narrowing con `typeof` para verificar si `id`
+//    es string o number y mostrá un mensaje distinto en cada caso:
+//    - Si es string: "El ID es un string: <id>"
+//    - Si es number: "El ID es un número: <id>"
+// 4. Llamá a la función con `"456"` y luego con `789`.
+// 5. Intentá asignar `id = null` sin chequeo y observá el error;
+//    luego, intentá con `id | null` y usá `?.` opcional.
+//
+// Escribí un comentario final explicando la diferencia entre `string | number`
+// y `string | null | undefined`, y cuándo conviene usar cada uno.
