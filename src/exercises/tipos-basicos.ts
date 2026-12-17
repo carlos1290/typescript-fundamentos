@@ -14,3 +14,40 @@
 //    en un segundo commit, corregila).
 // 6. Escribí un comentario al final del archivo explicando qué aprendiste
 //    o en qué te fijaste al pasar de `unknown` a `string`.
+
+export const nombre: string = 'Ada'
+export const edad: number = 29
+export const activo: boolean = true
+
+export const edadMasUno: number = edad + 1
+
+export const desconocido: unknown = typeof nombre
+
+// Esto NO compila (error buscado a propósito en el enunciado):
+// const saludoIncorrecto: string = desconocido
+// `unknown` no es asignable a `string` sin comprobar o afirmar el tipo antes.
+export const nombreConfirmado: string = desconocido as string
+
+export const cualquiera: any = '123'
+// Con `any` el chequeo de tipos queda desactivado: esto compila aunque la
+// operación no tenga sentido para todos los valores posibles de `cualquiera`.
+export const cualquieraComoNumero: number = Number(cualquiera) + 1
+
+export function ejercicioTiposBasicos() {
+  return {
+    nombre,
+    edad,
+    activo,
+    edadMasUno,
+    tipoDeDesconocido: typeof desconocido,
+    valorAfirmado: nombreConfirmado,
+    saludo: `Hola, ${nombre}`,
+    cualquieraComoNumero,
+  }
+}
+
+// Conclusión: `unknown` es el tipo seguro para valores que todavía no
+// conocemos, porque obliga a comprobar o afirmar antes de usarlos como otro
+// tipo. `any` hace lo contrario: apaga el typechecker y los errores pasan a
+// runtime. La aserción `as string` es una promesa al compilador: si la
+// promesa es falsa, el error explota en ejecución, no en compilación.

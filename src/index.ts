@@ -1,9 +1,9 @@
-// Punto de entrada: aquí se importa y ejecuta el ejercicio que se quiera probar.
-// Comentá o desa-comentá la línea correspondiente para cambiar de ejercicio.
+// Barrel del repo: reexporta los siete ejercicios resueltos.
 
-// import { ejercicioTiposBasicos } from './exercises/tipos-basicos'
-// import { ejercicioInterfaces } from './exercises/interfaces'
-// import { ejercicioClasesGenerics } from './exercises/clases-generics'
-// import { ejercicioNever } from './exercises/never'
-
-// Si no importás nada, solo comprobás que el tipocheck corra sobre los archivos existentes.
+export * from './exercises/tipos-basicos'
+export * from './exercises/interfaces'
+export * from './exercises/clases-generics'
+export * from './exercises/never'
+export * from './exercises/tuplas'
+export * from './exercises/union-types'
+export * from './exercises/function-types'
