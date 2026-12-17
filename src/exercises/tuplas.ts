@@ -15,3 +15,29 @@
 // Escribí un comentario final indicando si TypeScript dejó asignar la tupla
 // de tres elementos y por qué las tuplas tienen longitud fija conocida en
 // tiempo de compilación.
+
+export type Coordenada = [number, number]
+
+export let par: Coordenada = [0, 0]
+par = [10, 5]
+
+export function destacarCoordenadas([x, y]: Coordenada): string {
+  return `Coordenadas: x=${x}, y=${y}`
+}
+
+export function ejercicioTuplas() {
+  return {
+    par,
+    x: par[0],
+    y: par[1],
+    texto: destacarCoordenadas(par),
+  }
+}
+
+// @ts-expect-error: una tupla [number, number] tiene longitud fija de 2.
+export const tripleInvalida: Coordenada = [1, 2, 3]
+
+// Conclusión: no, TypeScript no dejó asignar tres elementos. La tupla
+// declara su forma exacta en compilación: cantidad de elementos y tipo de
+// cada posición. Por eso `par[0]` y `par[1]` se conocen como `number`, a
+// diferencia de un array común `number[]`, donde cualquier índice es válido.
