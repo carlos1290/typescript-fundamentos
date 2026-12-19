@@ -56,3 +56,7 @@ Cada push a `main` ejecuta `.github/workflows/deploy.yml` con Node 24:
 `npm ci`, typecheck, tests, build y publicación del artefacto en GitHub
 Pages. La demo no tiene dependencias de runtime: solo Vite como dev server
 y TypeScript en compilación.
+
+## Objetivos a futuro
+
+- [#2 Escribir tests de los ejercicios](https://github.com/carlos1290/typescript-fundamentos/issues/2)
